@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Kulaklık",
+    "description": "Aktif gürültü engelleme (ANC) özellikli, 40 saate varan pil ömrü sunan yüksek kaliteli stereo kablosuz kulaklık.",
+    "price": 1299.99,
+    "imageUrl": "assets/images/wireless_headphones.png",
+    "category": "Elektronik",
+    "isFavorite": false
+  },
+  {
+    "id": 2,
+    "name": "Akıllı Saat",
+    "description": "Su geçirmez tasarım, kalp ritmi ve uyku takibi, spor modları ve 7 günlük pil ömrüyle şık bir akıllı saat.",
+    "price": 1899.99,
+    "imageUrl": "assets/images/smart_watch.png",
+    "category": "Aksesuar",
+    "isFavorite": false
+  },
+  {
+    "id": 3,
+    "name": "Deri Sırt Çantası",
+    "description": "15.6 inç laptop bölmeli, suya dayanıklı hakiki deri el yapımı sırt çantası. Günlük kullanım için ideal.",
+    "price": 849.50,
+    "imageUrl": "assets/images/leather_backpack.png",
+    "category": "Moda",
+    "isFavorite": false
+  },
+  {
+    "id": 4,
+    "name": "Mekanik Klavye",
+    "description": "RGB aydınlatmalı, sessiz kırmızı switch mekanik klavye. Hem oyun hem de uzun çalışma seansları için mükemmel ergonomi.",
+    "price": 1450.00,
+    "imageUrl": "assets/images/mechanical_keyboard.png",
+    "category": "Elektronik",
+    "isFavorite": false
+  }
+]
